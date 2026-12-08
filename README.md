@@ -41,27 +41,9 @@ I enjoy focusing on performance, animation, UI decisions, and building projects 
   <tr>
     <td>
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=aniket-padyal&theme=tokyonight&hide_border=true" />
-      <!-- https://github-readme-streak-stats.herokuapp.com/?user=your-github-username -->
     </td>
     <td>
       <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2tucXU2dWQ4bnE1bGRxdjdpbzF1eWQweDhnbnJ0ZDFlMnNoOHYweCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/amrNGnZUeWhZC/giphy.gif" width="250" />
-    </td>
-  </tr>
-</table>
-
----
-
-# 🌱 **GitHub Activity (Heatmap)**
-
-<!-- <table align="center"> -->
-  <tr>
-    <td>
-      <!-- <img <img src='https://www.gitclear.com/snap_changelogs/229cc023-f4a6-4d27-a111-31e19a79c7d9.png' /> -->
-    </td>
-    <td>
-    <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aniket-padyal&theme=tokyo-night&hide_border=true" />
-</p>
     </td>
   </tr>
 </table>
