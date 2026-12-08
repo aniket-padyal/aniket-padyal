@@ -40,7 +40,8 @@ I enjoy focusing on performance, animation, UI decisions, and building projects 
 <table align="center">
   <tr>
     <td>
-      <img src="https://streak-stats.vercel.app?user=aniket-padyal&theme=tokyonight&hide_border=true" />
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=aniket-padyal&theme=tokyonight&hide_border=true" />
+      <!-- https://github-readme-streak-stats.herokuapp.com/?user=your-github-username -->
     </td>
     <td>
       <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2tucXU2dWQ4bnE1bGRxdjdpbzF1eWQweDhnbnJ0ZDFlMnNoOHYweCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/amrNGnZUeWhZC/giphy.gif" width="250" />
